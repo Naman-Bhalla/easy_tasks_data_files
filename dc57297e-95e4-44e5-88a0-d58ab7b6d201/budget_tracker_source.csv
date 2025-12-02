@@ -1,0 +1,21 @@
+Date,Category,Description,Payment Method,Amount,Month
+2024-01-03,Housing,Rent - January,Bank Transfer,1450,January
+2024-01-05,Utilities,Electric Bill,ACH,120,January
+2024-01-08,Groceries,Weekend Grocery Run,Credit Card,185.35,January
+2024-01-12,Transportation,Metro Pass Reload,Debit Card,72,January
+2024-01-15,Entertainment,Concert Tickets,Credit Card,220,January
+2024-01-20,Insurance,Auto Insurance,Bank Transfer,310,January
+2024-02-02,Housing,Rent - February,Bank Transfer,1450,February
+2024-02-06,Utilities,Water Bill,ACH,64.5,February
+2024-02-09,Groceries,Weekly Grocery,Credit Card,172.15,February
+2024-02-14,Dining,Valentine's Dinner,Credit Card,138,February
+2024-02-18,Savings,Emergency Fund Deposit,Bank Transfer,400,February
+2024-02-22,Transportation,Ride Share Trips,Credit Card,96,February
+2024-03-03,Housing,Rent - March,Bank Transfer,1450,March
+2024-03-06,Utilities,Gas Bill,ACH,88.2,March
+2024-03-09,Groceries,Farmers Market,Debit Card,160.75,March
+2024-03-15,Healthcare,Dental Cleaning,Credit Card,240,March
+2024-03-19,Education,Online Course,Credit Card,520,March
+2024-03-24,Entertainment,Streaming Annual Fee,Debit Card,129.99,March
+2024-04-02,Housing,Rent - April,Bank Transfer,1450,April
+2024-04-05,Travel,Weekend Getaway Flights,Credit Card,680,April

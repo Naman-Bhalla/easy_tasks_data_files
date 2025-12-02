@@ -1,0 +1,21 @@
+EventID,EventName,EventDate,Status,ActiveFlag,Sponsor,ProjectedBudget,ActualExpenses,RevenueRaised,SponsorContribution
+EB001,Spring Arts Gala,2024-03-15,Completed,No,BluePeak Capital,85000,83000,120000,50000
+EB002,River Cleanup Benefit,2024-04-05,Completed,No,EcoWave Alliance,45000,47000,61000,25000
+EB003,STEM Discovery Fair,2024-05-01,Completed,No,NovaTech Labs,38000,36000,54000,22000
+EB004,Harbor Jazz Night,2024-06-10,Completed,No,SoundSphere Media,52000,51500,73000,32000
+EB005,Back-to-School Bash,2024-08-18,Planned,Yes,LearningTree Books,41000,12500,15000,18000
+EB006,Autumn Harvest Dinner,2024-10-05,Planned,Yes,GreenField Groves,57000,8400,22000,26000
+EB007,Winter Warmth Drive,2023-12-05,Completed,No,WarmthWorks Apparel,33000,34500,48000,21000
+EB008,City Park Concert,2024-07-12,Completed,No,Riverlight Energy,61000,60000,88000,34000
+EB009,Literacy Marathon,2024-09-07,Planned,Yes,PageTurner Media,29000,6200,9000,15000
+EB010,Coastal Resilience Summit,2024-11-21,Planned,No,HarborGuard Insurance,76000,10200,18000,40000
+EB011,Youth Robotics Challenge,2025-02-08,Planned,No,CircuitWave Systems,64000,4300,7000,35000
+EB012,Mountain Trail Run,2024-05-25,Completed,No,SummitPeak Outfitters,28000,26500,43000,19000
+EB013,Community Health Expo,2024-03-28,Completed,No,Wellnest Clinics,36000,35500,52000,24000
+EB014,Neighborhood Film Fest,2024-07-26,Completed,No,Lighthouse Screens,42000,41000,65000,27000
+EB015,Solar Futures Forum,2024-12-03,Planned,Yes,SunGrid Partners,68000,9100,25000,36000
+EB016,Makers Market Weekend,2024-06-22,Completed,No,CreateLab Foundation,24000,23200,37000,15000
+EB017,Urban Farming Lab Launch,2024-09-30,Planned,Yes,MetroGrow Foods,59000,7300,16000,28000
+EB018,Veterans Appreciation Gala,2024-05-18,Completed,No,HonorBridge Bank,96000,95500,140000,55000
+EB019,Mindful Living Retreat,2024-10-18,Planned,Yes,TranquilEarth Spas,53000,7800,19000,25000
+EB020,Innovation Incubator Pitch,2024-08-02,Planned,Yes,VentureSphere Capital,72000,11000,26000,38000

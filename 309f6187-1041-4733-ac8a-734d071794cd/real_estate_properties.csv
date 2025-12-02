@@ -1,0 +1,21 @@
+Property ID,Address,Type,Price,Area (sq ft),Broker
+R-1001,742 Pinecrest Ave,Residential,485000,2100,Hearthstone Realty
+R-1002,58 Waverly Lane,Residential,395000,1850,UrbanNest Group
+R-1003,903 Lake Shore Dr,Residential,620000,2550,Latitude Homes
+R-1004,144 Beacon Terrace,Residential,715000,2890,Hearthstone Realty
+R-1005,27 Orchard Hollow,Residential,332000,1725,Northwind Estates
+R-1006,978 Canyon View Rd,Residential,865000,3100,PrimeSpace Agents
+R-1007,610 Willow Creek Ct,Residential,540000,2380,UrbanNest Group
+R-1008,355 Maple Row,Residential,458500,1985,Latitude Homes
+C-2001,12 Market Plaza,Commercial,1180000,5200,Metro Commercial
+C-2002,803 Harbor Exchange,Commercial,1540000,6700,CityCore Brokers
+C-2003,415 Midtown Arcade,Commercial,990000,4300,Prospect Partners
+C-2004,66 Summit Pointe,Commercial,1275000,5600,Metro Commercial
+C-2005,220 Bayfront Walk,Commercial,1375000,6100,CityCore Brokers
+C-2006,941 Ledger Square,Commercial,880000,4100,Prospect Partners
+I-3001,788 Foundry Loop,Industrial,1640000,9200,LogiFlex Realty
+I-3002,230 Freightway Blvd,Industrial,1850000,10450,IronGate Properties
+I-3003,57 Machinery Way,Industrial,1495000,8700,LogiFlex Realty
+I-3004,980 Alloy Street,Industrial,1710000,9800,Industrial Edge
+I-3005,432 Depot Crossing,Industrial,1580000,9400,IronGate Properties
+I-3006,1090 Supply Route,Industrial,1420000,8650,Industrial Edge

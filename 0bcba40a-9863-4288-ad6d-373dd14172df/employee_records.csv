@@ -1,0 +1,26 @@
+Employee ID,Name,Department,Salary,Performance Score,Hire Date,Manager,Bonus
+E1001,Ava Johnson,Engineering,93000,9.1,2017-04-15,ManagerA,6500
+E1002,Liam Patel,Sales,72000,8.7,2019-08-21,ManagerB,4800
+E1003,Mia Chen,Marketing,68000,7.9,2020-02-10,ManagerC,3500
+E1004,Noah Smith,Engineering,102000,9.4,2015-11-03,ManagerA,7500
+E1005,Emma Davis,HR,64000,8.2,2018-05-12,ManagerD,4000
+E1006,Oliver Garcia,Finance,88000,8.9,2016-09-29,ManagerB,6200
+E1007,Isabella Lopez,Engineering,97000,9.7,2014-01-18,ManagerA,8100
+E1008,Elijah Wright,Sales,75000,8.4,2019-12-05,ManagerB,5200
+E1009,Sophia Hall,Marketing,71000,7.4,2021-03-22,ManagerC,3300
+E1010,James Allen,HR,66000,8.6,2017-07-14,ManagerD,4300
+E1011,Charlotte Young,Finance,91000,9.0,2016-06-30,ManagerB,6400
+E1012,Benjamin King,Engineering,94000,8.8,2018-10-11,ManagerA,7000
+E1013,Harper Scott,Sales,79000,9.2,2015-04-07,ManagerB,5500
+E1014,William Green,Marketing,67000,7.6,2020-08-19,ManagerC,3600
+E1015,Amelia Baker,HR,62000,8.1,2019-01-23,ManagerD,3900
+E1016,Lucas Carter,Finance,89000,8.5,2017-03-04,ManagerB,6100
+E1017,Evelyn Rivera,Engineering,95500,9.3,2016-12-27,ManagerA,7800
+E1018,Logan Martinez,Sales,73000,7.8,2020-06-09,ManagerB,4100
+E1019,Aria Perez,Marketing,69000,8.7,2018-02-16,ManagerC,4700
+E1020,Henry Turner,HR,60500,7.5,2021-05-02,ManagerD,3200
+E1021,Grace Phillips,Finance,93000,9.1,2015-09-13,ManagerB,6600
+E1022,Daniel Campbell,Engineering,99000,9.5,2014-04-25,ManagerA,8200
+E1023,Victoria Parker,Sales,76500,8.3,2019-11-17,ManagerB,5000
+E1024,Jack Edwards,Marketing,70500,8.0,2017-02-08,ManagerC,3800
+E1025,Penelope Morris,HR,63500,8.4,2018-09-05,ManagerD,4200

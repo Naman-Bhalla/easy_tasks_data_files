@@ -1,0 +1,28 @@
+StudentID,YearLevel,ScholarshipRate,Major,Tuition,TuitionFactor,GPA
+STU202301,Freshman,0.25,Computer Science,14800,1.02,3.41
+STU202302,Sophomore,0.15,Business Analytics,14250,1.01,3.12
+STU202303,Junior,0.30,Nursing,15100,1.05,3.58
+STU202304,Senior,0.10,Mechanical Engineering,15650,1.03,3.25
+STU202305,Freshman,0.20,Psychology,13800,0.99,3.05
+STU202306,Sophomore,0.35,Computer Science,15020,1.04,3.72
+STU202307,Junior,0.22,Business Analytics,14480,1.02,3.33
+STU202308,Senior,0.18,Environmental Science,13950,1.00,3.18
+STU202309,Freshman,0.28,Nursing,15240,1.06,3.67
+STU202310,Sophomore,0.12,Mechanical Engineering,15820,1.05,2.94
+STU202311,Junior,0.26,Psychology,14060,1.01,3.44
+STU202312,Senior,0.19,Computer Science,14990,1.03,3.59
+STU202313,Freshman,0.14,Business Analytics,14110,0.98,2.88
+STU202314,Sophomore,0.24,Environmental Science,13740,1.00,3.21
+STU202315,Junior,0.11,Mechanical Engineering,16050,1.04,3.11
+STU202316,Senior,0.29,Nursing,15520,1.02,3.48
+STU202317,Freshman,0.23,Computer Science,14760,1.01,3.27
+STU202318,Sophomore,0.17,Psychology,13920,0.97,2.76
+STU202319,Junior,0.21,Environmental Science,14080,1.02,3.34
+STU202320,Senior,0.16,Business Analytics,14390,1.03,3.52
+STU202321,Freshman,0.09,Mechanical Engineering,15910,1.06,3.19
+STU202322,Sophomore,0.27,Nursing,15340,1.04,3.63
+STU202323,Junior,0.31,Computer Science,15180,1.05,3.82
+STU202324,Senior,0.13,Psychology,14270,0.99,2.85
+STU202325,Freshman,0.32,Environmental Science,13850,0.96,3.09
+STU202326,Sophomore,0.18,Business Analytics,14580,1.02,3.28
+STU202327,Junior,0.20,Mechanical Engineering,16120,1.07,3.39

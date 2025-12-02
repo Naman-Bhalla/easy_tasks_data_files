@@ -1,0 +1,11 @@
+Guitar Rehearsal Sample
+-----------------------
+Track: guitar_riff.wav
+Details: A short mixdown of layered guitar tones that needs EQ tweaks.
+
+Task context:
+1. Open VLC media player.
+2. Add the provided `guitar_riff.wav` file to the playlist.
+3. Start playback so you can hear the audio.
+4. Open the audio effects window and enable the equalizer.
+5. Choose the "Rock" preset to shape the tone appropriately.

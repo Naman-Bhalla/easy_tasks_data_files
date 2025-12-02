@@ -1,0 +1,26 @@
+PropertyID,Address,Type,Price,Agent,DateAcquired
+PR1001,"415 Maple Ridge Ave, Denver, CO",Residential,485000,Nora Hayes,2022-03-18
+PR1002,"82 Harbor View Rd, Miami, FL",Residential,612000,Miguel Chen,2023-07-05
+PR1003,"930 W Jackson Blvd, Chicago, IL",Commercial,1850000,Priya Kapoor,2021-11-22
+PR1004,"1600 Clay St, Oakland, CA",Industrial,2430000,Liam Ortiz,2022-06-30
+PR1005,"74 Cedar Crest Ln, Boise, ID",Residential,368000,Olivia Brooks,2024-01-09
+PR1006,"12 Fisherman's Wharf, Boston, MA",Commercial,1290000,Nora Hayes,2022-09-15
+PR1007,"500 Tech Park Dr, Austin, TX",Industrial,3275000,Miguel Chen,2023-02-10
+PR1008,"2901 Westlake Ave N, Seattle, WA",Commercial,1525000,Priya Kapoor,2021-12-14
+PR1009,"221 Bluff Hill Rd, Nashville, TN",Residential,452000,Liam Ortiz,2022-08-03
+PR1010,"87 Orchard Street, New York, NY",Commercial,2100000,Olivia Brooks,2023-05-19
+PR1011,"340 Industrial Loop, Toledo, OH",Industrial,1980000,Nora Hayes,2022-11-02
+PR1012,"19 Riverstone Ct, Richmond, VA",Residential,389500,Miguel Chen,2023-04-07
+PR1013,"6100 Desert Bloom Dr, Phoenix, AZ",Residential,410000,Priya Kapoor,2022-02-25
+PR1014,"455 Bay Street, San Francisco, CA",Commercial,2375000,Liam Ortiz,2021-10-18
+PR1015,"801 Logistics Rd, Memphis, TN",Industrial,2750000,Olivia Brooks,2023-09-27
+PR1016,"225 Oak Meadow Dr, Minneapolis, MN",Residential,365000,Nora Hayes,2022-04-12
+PR1017,"90 Midtown Pkwy, Atlanta, GA",Commercial,1675000,Miguel Chen,2023-01-23
+PR1018,"1780 Harbor Industrial Way, Long Beach, CA",Industrial,3120000,Priya Kapoor,2022-07-14
+PR1019,"59 Lakefront Blvd, Cleveland, OH",Residential,438000,Liam Ortiz,2024-02-02
+PR1020,"120 S Meridian Ave, Oklahoma City, OK",Commercial,1420000,Olivia Brooks,2021-09-09
+PR1021,"388 Foundry Park, Pittsburgh, PA",Industrial,2655000,Nora Hayes,2023-06-11
+PR1022,"245 Summit Ridge Rd, Burlington, VT",Residential,512000,Miguel Chen,2022-05-24
+PR1023,"970 Union Depot Rd, Kansas City, MO",Industrial,2380000,Priya Kapoor,2023-03-16
+PR1024,"46 Seaside Promenade, San Diego, CA",Residential,599000,Liam Ortiz,2021-08-27
+PR1025,"133 Innovation Blvd, Raleigh, NC",Commercial,1585000,Olivia Brooks,2022-10-05

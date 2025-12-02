@@ -1,0 +1,26 @@
+SKU,Description,Current Stock,Min Stock,Lead Time (Days),Supplier
+SKU001,Steel Bolts 5mm,320,250,5,Fortis Fasteners
+SKU002,Aluminum Rivets,180,220,7,Vector Metals
+SKU003,Packing Tape Clear,540,400,3,WrapRight Supplies
+SKU004,Shipping Labels 4x6,190,260,4,LabelWorks
+SKU005,Wood Pallets 40x48,85,120,9,Midwest Timber
+SKU006,Stretch Film 18in,260,200,6,WrapRight Supplies
+SKU007,Bubble Wrap Roll,140,180,6,AirCush Co
+SKU008,Plastic Bins Small,310,240,8,Stackable Systems
+SKU009,Metal Shelving Uprights,65,90,12,StorAll Fabrication
+SKU010,Forklift Batteries,12,15,21,VoltEdge Energy
+SKU011,LED Aisle Lights,95,110,10,BrightLite
+SKU012,High-Vis Vests,210,180,5,SafeGuard Gear
+SKU013,Work Gloves Nitrile,430,350,4,SafeGuard Gear
+SKU014,Shipping Boxes Medium,720,600,3,Boxly
+SKU015,Shipping Boxes Large,410,380,4,Boxly
+SKU016,Steel Strapping,155,200,11,Vector Metals
+SKU017,Ratchet Straps,130,150,7,CargoSecure
+SKU018,Dock Bumpers,28,40,15,Harbor Armor
+SKU019,Pallet Jacks,18,20,18,LiftRight
+SKU020,Barcode Scanners,42,60,9,ScanTek
+SKU021,Safety Cones,260,220,5,SafeGuard Gear
+SKU022,Inventory Tablets,34,45,14,ScanTek
+SKU023,Dust Masks,510,450,4,CleanAir Supply
+SKU024,Hearing Protection,300,260,6,CleanAir Supply
+SKU025,Industrial Fans,22,30,16,AirFlow Equipment

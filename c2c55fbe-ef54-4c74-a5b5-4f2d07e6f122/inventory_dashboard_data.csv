@@ -1,0 +1,21 @@
+Item ID,Description,Category,Quantity,Unit Cost,Total Value
+INV-1001,4K Security Camera,Electronics,18,145.50,2619.00
+INV-1002,Cat6 Network Cable (50m),Electronics,32,27.30,873.60
+INV-1003,Industrial Router,Electronics,7,312.40,2186.80
+INV-1004,Thermal Receipt Printer,Electronics,14,189.00,2646.00
+INV-2001,Corrugated Boxes (Large),Packaging,45,1.85,83.25
+INV-2002,Bubble Wrap Roll,Packaging,28,12.60,352.80
+INV-2003,Shipping Labels Pack,Packaging,60,0.14,8.40
+INV-3001,Executive Notebooks,Office Supplies,22,4.75,104.50
+INV-3002,Gel Ink Pens (12pk),Office Supplies,35,7.20,252.00
+INV-3003,Whiteboard Markers Set,Office Supplies,15,11.30,169.50
+INV-4001,HVAC Filter Set,Maintenance,9,38.00,342.00
+INV-4002,Floor Cleaner Drum,Maintenance,12,26.50,318.00
+INV-4003,LED Worklights,Maintenance,8,59.75,478.00
+INV-5001,Nitrile Gloves (Case),Safety,55,18.40,1012.00
+INV-5002,Hard Hats,Safety,16,34.90,558.40
+INV-6001,Sit-Stand Desk,Furniture,6,485.00,2910.00
+INV-6002,Ergonomic Chair,Furniture,10,265.50,2655.00
+INV-6003,Filing Cabinet,Furniture,4,199.99,799.96
+INV-7001,Wireless Presenter,IT Accessories,5,42.30,211.50
+INV-7002,USB-C Docking Station,IT Accessories,3,138.25,414.75

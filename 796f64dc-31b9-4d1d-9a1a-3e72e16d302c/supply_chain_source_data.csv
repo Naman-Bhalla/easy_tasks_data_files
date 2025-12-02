@@ -1,0 +1,25 @@
+Route,Region,Supplier,Total Shipments,On-Time Deliveries
+Pacific Express,West,Cascadia Freight,420,390
+Pacific Express,West,Rainier Carriers,405,374
+Mountain Pass,Rockies,Summit Logistics,398,360
+Mountain Pass,Rockies,High Trail Freight,416,367
+Atlantic Coastal,East,Seaboard Partners,455,430
+Atlantic Coastal,East,Harborline Transport,440,401
+Midwest Direct,Midwest,Heartland Freight,386,355
+Midwest Direct,Midwest,Prairie Rail,392,346
+Southern Crescent,South,GulfStream Freight,478,446
+Southern Crescent,South,Magnolia Transit,463,421
+Great Lakes Link,North,Cascade Superior Logistics,372,341
+Great Lakes Link,North,Erie Cargo,388,347
+Desert Sun,Southwest,Mojave Movers,360,322
+Desert Sun,Southwest,Canyon Express,375,331
+Northern Frontier,North,Aurora Freight,342,318
+Northern Frontier,North,Polar Route,356,319
+Coastal Intermodal,East,Atlantic Nexus,412,377
+Coastal Intermodal,East,Tidewater Freight,428,395
+Cross-Border Gate,International,MapleTrack Logistics,384,349
+Cross-Border Gate,International,PrairieNorth Cargo,399,366
+AeroGround Prime,National,Skylift Logistics,365,333
+AeroGround Prime,National,Jetstream Freight,352,320
+Inland Delta,Central,Riverbend Cargo,409,371
+Inland Delta,Central,BasinLine Freight,395,356

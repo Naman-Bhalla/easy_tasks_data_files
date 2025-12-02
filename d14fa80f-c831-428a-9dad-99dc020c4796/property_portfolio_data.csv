@@ -1,0 +1,23 @@
+Property ID,Type,Location,Purchase Price,Current Value,Rental Income
+PR-101,Condo,"Manhattan, NY",720000,815000,3800
+PR-102,Single-Family,"Brooklyn, NY",580000,640000,3200
+PR-103,Multi-Family,"Queens, NY",1150000,1320000,9100
+PR-104,Retail,"Jersey City, NJ",2400000,2150000,14500
+PR-105,Industrial,"Newark, NJ",3050000,3340000,21000
+PR-106,Condo,"Hoboken, NJ",890000,1010000,4600
+PR-107,Condo,"Stamford, CT",465000,512000,2650
+PR-108,Single-Family,"White Plains, NY",640000,600000,3200
+PR-109,Mixed-Use,"Harlem, NY",1780000,1940000,12400
+PR-110,Office,"Newark, NJ",1300000,1280000,8900
+PR-111,Condo,"Long Island City, NY",950000,1050000,5100
+PR-112,Single-Family,"New Rochelle, NY",710000,765000,3550
+PR-113,Retail,"Yonkers, NY",2100000,2360000,16500
+PR-114,Industrial,"Elizabeth, NJ",2600000,2730000,18200
+PR-115,Mixed-Use,"Downtown Brooklyn, NY",2150000,2420000,15700
+PR-116,Multi-Family,"Astoria, NY",1340000,1410000,9200
+PR-117,Industrial,"Secaucus, NJ",4800000,5150000,28300
+PR-118,Single-Family,"Montclair, NJ",720000,765000,3600
+PR-119,Office,"Stamford, CT",1480000,1520000,10300
+PR-120,Mixed-Use,"Jersey City, NJ",1980000,2050000,13250
+PR-121,Retail,"Newark, NJ",1760000,1695000,12800
+PR-122,Multi-Family,"New Brunswick, NJ",780000,835000,6300

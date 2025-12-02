@@ -1,0 +1,101 @@
+Region,Quarter,Units Sold,Unit Price,Cost per Unit
+North Summit,Q1,1767,22.7,9.7
+North Summit,Q2,1905,28.0,9.0
+North Summit,Q3,2108,28.3,11.3
+North Summit,Q4,2291,25.6,13.6
+South Coast,Q1,1196,52.15,39.15
+South Coast,Q2,1313,57.0,50.0
+South Coast,Q3,1388,60.85,50.0
+South Coast,Q4,1287,65.7,50.0
+East Valley,Q1,1823,41.7,25.7
+East Valley,Q2,2019,43.0,26.0
+East Valley,Q3,2239,47.3,31.3
+East Valley,Q4,2548,53.6,42.6
+West Ridge,Q1,1992,53.05,39.05
+West Ridge,Q2,2179,62.0,46.0
+West Ridge,Q3,2443,62.95,50.0
+West Ridge,Q4,2523,61.9,45.9
+Central Plains,Q1,1045,43.85,37.85
+Central Plains,Q2,1246,42.0,30.0
+Central Plains,Q3,1365,43.15,33.15
+Central Plains,Q4,1486,45.3,30.3
+Lakeside,Q1,1081,65.6,50.0
+Lakeside,Q2,1211,68.0,50.0
+Lakeside,Q3,1401,73.4,50.0
+Lakeside,Q4,1509,76.8,50.0
+Highland,Q1,2114,73.3,50.0
+Highland,Q2,2410,74.0,50.0
+Highland,Q3,2535,75.7,50.0
+Highland,Q4,2915,79.4,50.0
+Riverbend,Q1,1471,61.7,42.7
+Riverbend,Q2,1706,68.0,43.0
+Riverbend,Q3,2038,68.3,42.3
+Riverbend,Q4,2164,73.6,50.0
+Maple Grove,Q1,1411,28.35,9.35
+Maple Grove,Q2,1369,31.0,5.0
+Maple Grove,Q3,1549,37.65,8.65
+Maple Grove,Q4,1838,37.3,17.3
+Cedar Point,Q1,1469,58.85,33.85
+Cedar Point,Q2,1363,65.0,47.0
+Cedar Point,Q3,1791,69.15,48.15
+Cedar Point,Q4,1850,66.3,45.3
+Silver Creek,Q1,1420,52.3,47.3
+Silver Creek,Q2,1714,51.0,38.0
+Silver Creek,Q3,1776,59.7,46.7
+Silver Creek,Q4,2052,60.4,50.0
+Golden Fields,Q1,1072,72.35,50.0
+Golden Fields,Q2,907,74.0,50.0
+Golden Fields,Q3,1268,73.65,50.0
+Golden Fields,Q4,1314,83.3,50.0
+Prairie View,Q1,989,40.0,28.0
+Prairie View,Q2,1110,43.0,30.0
+Prairie View,Q3,1268,40.0,25.0
+Prairie View,Q4,1576,45.0,38.0
+Harbor Town,Q1,1098,60.85,41.85
+Harbor Town,Q2,1283,63.0,37.0
+Harbor Town,Q3,1450,66.15,42.15
+Harbor Town,Q4,1624,66.3,47.3
+Forest Glen,Q1,1204,41.7,29.7
+Forest Glen,Q2,1159,43.0,39.0
+Forest Glen,Q3,1203,46.3,42.3
+Forest Glen,Q4,1315,53.6,45.6
+Meadowbrook,Q1,901,36.0,17.0
+Meadowbrook,Q2,814,42.0,22.0
+Meadowbrook,Q3,1137,42.0,28.0
+Meadowbrook,Q4,1178,47.0,30.0
+Pine Hills,Q1,1041,29.45,7.45
+Pine Hills,Q2,1218,34.0,18.0
+Pine Hills,Q3,1148,29.55,7.55
+Pine Hills,Q4,1390,37.1,20.1
+Canyon Edge,Q1,1191,33.15,7.15
+Canyon Edge,Q2,1186,36.0,9.0
+Canyon Edge,Q3,1351,41.85,20.85
+Canyon Edge,Q4,1581,43.7,15.7
+Sunset Bay,Q1,707,59.7,36.7
+Sunset Bay,Q2,885,66.0,39.0
+Sunset Bay,Q3,1146,67.3,41.3
+Sunset Bay,Q4,1030,70.6,44.6
+Granite Falls,Q1,679,38.95,13.95
+Granite Falls,Q2,862,39.0,19.0
+Granite Falls,Q3,845,41.05,24.05
+Granite Falls,Q4,1070,47.1,22.1
+Willow Creek,Q1,660,43.75,32.75
+Willow Creek,Q2,984,48.0,36.0
+Willow Creek,Q3,900,44.25,32.25
+Willow Creek,Q4,953,52.5,46.5
+Oak Meadow,Q1,855,24.55,5.55
+Oak Meadow,Q2,869,30.0,11.0
+Oak Meadow,Q3,857,31.45,20.45
+Oak Meadow,Q4,1145,33.9,14.9
+Redwood Junction,Q1,1617,44.75,28.75
+Redwood Junction,Q2,1831,44.0,27.0
+Redwood Junction,Q3,1971,49.25,28.25
+Redwood Junction,Q4,2253,49.5,33.5
+Coral Springs,Q1,2126,20.75,5.0
+Coral Springs,Q2,2347,23.0,5.0
+Coral Springs,Q3,2440,24.25,5.0
+Coral Springs,Q4,2574,25.5,5.0
+Bayside Market,Q1,1179,51.35,21.35
+Bayside Market,Q2,1433,50.0,20.0
+Bayside Market,Q3,1585,54.65,24.65
+Bayside Market,Q4,1493,56.3,32.3

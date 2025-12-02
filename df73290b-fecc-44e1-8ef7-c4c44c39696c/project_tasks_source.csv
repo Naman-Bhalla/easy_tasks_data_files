@@ -1,0 +1,30 @@
+Project,Phase,DurationDays,EstimatedCostUSD,Status
+P01,Planning,27,5000,On Track
+P02,Execution,17,7100,Delayed
+P03,Closure,42,9500,Completed
+P04,Planning,40,13200,On Track
+P05,Execution,46,17800,On Track
+P06,Closure,21,23600,Delayed
+P07,Planning,39,30500,Completed
+P08,Execution,29,38900,On Track
+P09,Closure,47,46200,Delayed
+P10,Planning,14,5000,On Track
+P11,Execution,41,7100,Delayed
+P12,Closure,35,9500,Completed
+P13,Planning,43,13200,On Track
+P14,Execution,42,17800,On Track
+P15,Closure,22,23600,Delayed
+P16,Planning,38,30500,Completed
+P17,Execution,17,38900,On Track
+P18,Closure,11,46200,Delayed
+P19,Planning,26,5000,On Track
+P20,Execution,36,7100,Delayed
+P21,Closure,11,9500,Completed
+P22,Planning,36,13200,On Track
+P23,Execution,32,17800,On Track
+P24,Closure,45,23600,Delayed
+P25,Planning,37,30500,Completed
+P26,Execution,41,38900,On Track
+P27,Closure,45,46200,Delayed
+P28,Planning,37,5000,On Track
+P29,Execution,21,7100,Delayed

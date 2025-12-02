@@ -1,0 +1,21 @@
+ItemID,SKU,ProductName,Category,Warehouse,CurrentStock,ReorderPoint,MonthlyDemand,BackorderUnits,Supplier,UnitCostUSD
+INV-001,EL-4KTV55,55" 4K Smart TV,Electronics,Warehouse A,120,60,95,5,NorthVision,520
+INV-002,EL-SND101,Wireless Soundbar Pro,Electronics,Warehouse B,48,50,62,12,NovaAudio,310
+INV-003,EL-LPT360,UltraLight Laptop 13",Electronics,Warehouse A,34,40,58,9,Vertex Systems,890
+INV-004,EL-PHN900,5G Flagship Phone,Electronics,Warehouse C,15,35,80,20,Radiant Mobile,650
+INV-005,EL-DRN220,4K Action Drone,Electronics,Warehouse A,8,20,45,14,SkyPulse,430
+INV-006,EL-CAM880,Mirrorless Camera XT,Electronics,Warehouse B,27,30,38,6,OptiCore,780
+INV-007,EL-TAB110,11" Productivity Tablet,Electronics,Warehouse A,65,55,70,3,BlueOrbit,410
+INV-008,EL-GME240,VR Gaming Console,Electronics,Warehouse C,0,25,54,28,HyperPlay,520
+INV-009,EL-WCH350,Premium Smartwatch,Electronics,Warehouse B,92,60,88,4,PulseWave,260
+INV-010,EL-CHR720,Smart Home Hub,Electronics,Warehouse A,41,45,52,7,Domotek,180
+INV-011,EL-MON650,34" Curved Monitor,Electronics,Warehouse B,19,28,33,11,PixelPeak,390
+INV-012,EL-PRS510,Portable Projector,Electronics,Warehouse C,22,26,31,5,BeamLite,225
+INV-013,EL-ROU900,Wi-Fi 6E Router,Electronics,Warehouse A,58,32,46,2,NetSpire,150
+INV-014,EL-BUD715,Sport Wireless Buds,Electronics,Warehouse C,134,70,120,0,SoundFlux,98
+INV-015,CL-JKT210,Thermal Trail Jacket,Clothing,Warehouse A,44,30,40,5,AlpineWear,120
+INV-016,CL-SHR510,Slim Stretch Chinos,Clothing,Warehouse B,18,35,50,16,MetroStitch,58
+INV-017,CL-DRS880,Summer Wrap Dress,Clothing,Warehouse C,0,25,42,20,LunaFabric,72
+INV-018,CL-SNK420,Knit Running Shoes,Clothing,Warehouse A,77,45,65,4,FleetStep,95
+INV-019,CL-HDY305,Fleece City Hoodie,Clothing,Warehouse B,12,28,36,10,UrbanLayer,48
+INV-020,CL-TSH150,Organic Cotton Tee,Clothing,Warehouse C,210,90,150,0,Evergreen Thread,22

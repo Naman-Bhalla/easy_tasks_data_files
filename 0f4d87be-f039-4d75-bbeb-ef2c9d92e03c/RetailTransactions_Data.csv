@@ -1,0 +1,33 @@
+TransactionID,DateString,CustomerID,Product,Quantity,Price,Discount,PaymentMethod
+RT001,2024-05-01,CUST601,Smartphone Case,3,18.50,2.00,Credit Card
+RT002,2024-05-01,CUST602,4K Monitor,1,249.99,15.00,Debit Card
+RT003,2024-05-02,CUST603,Wireless Charger,2,35.00,5.00,Mobile Pay
+RT004,2024-05-02,CUST604,Travel Mug,4,12.50,4.00,Cash
+RT005,2024-05-03,CUST605,Bluetooth Speaker,1,129.00,10.00,Credit Card
+RT006,2024-05-03,CUST606,Noise-Canceling Headphones,1,219.00,20.00,Credit Card
+RT007,2024-05-04,CUST607,Fitness Tracker,2,99.99,12.00,Gift Card
+RT008,2024-05-04,CUST608,Laptop Stand,2,44.00,5.00,Debit Card
+RT009,2024-05-05,CUST609,Portable SSD,1,179.50,15.00,Credit Card
+RT010,2024-05-05,CUST610,Desk Lamp,3,32.00,4.00,Cash
+RT011,2024-05-06,CUST611,Graphic Tablet,1,299.00,25.00,Bank Transfer
+RT012,2024-05-06,CUST612,Mechanical Keyboard,2,119.99,10.00,Credit Card
+RT013,2024-05-07,CUST613,USB-C Hub,3,28.50,3.00,Mobile Pay
+RT014,2024-05-07,CUST614,Smart Thermostat Sensor,2,59.00,5.00,Debit Card
+RT015,2024-05-08,CUST615,Drone Battery,1,149.99,8.00,Credit Card
+RT016,2024-05-08,CUST616,Standing Desk Mat,1,110.00,6.00,Cash
+RT017,2024-05-09,CUST617,Wireless Earbuds,2,129.50,12.00,Credit Card
+RT018,2024-05-09,CUST618,Smartwatch Band,4,21.00,4.00,Mobile Pay
+RT019,2024-05-10,CUST619,Portable Projector,1,359.00,30.00,Debit Card
+RT020,2024-05-10,CUST620,Action Camera,1,289.99,18.00,Credit Card
+RT021,2024-05-11,CUST621,Gaming Mouse,3,49.99,6.00,Gift Card
+RT022,2024-05-11,CUST622,DSLR Tripod,1,134.00,9.00,Cash
+RT023,2024-05-12,CUST623,Video Doorbell,1,229.50,18.00,Bank Transfer
+RT024,2024-05-12,CUST624,Smart Light Kit,2,84.00,7.00,Credit Card
+RT025,2024-05-13,CUST625,Streaming Microphone,1,159.00,12.00,Debit Card
+RT026,2024-05-13,CUST626,VR Headset Strap,2,37.50,3.00,Cash
+RT027,2024-05-14,CUST627,Electric Kettle,2,48.00,4.00,Mobile Pay
+RT028,2024-05-14,CUST628,Smart Home Hub,1,179.99,14.00,Credit Card
+RT029,2024-05-15,CUST629,Wireless Presenter,3,26.00,3.00,Debit Card
+RT030,2024-05-15,CUST630,Photo Printer Paper,5,14.00,5.00,Cash
+RT031,2024-05-16,CUST631,Bluetooth Tracker Pack,4,23.50,4.00,Gift Card
+RT032,2024-05-16,CUST632,Smart Air Purifier,1,319.00,22.00,Credit Card

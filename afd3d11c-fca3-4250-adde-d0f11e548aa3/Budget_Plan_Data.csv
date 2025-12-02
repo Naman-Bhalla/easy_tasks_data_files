@@ -1,0 +1,30 @@
+Department,Initiative,Budget_Amount,Review_Date,Project_Code,Notes,Total_Allocated
+Finance,Quarterly Forecast Alignment,185000,01/10/2023,FIN01,Finalize updated revenue projections,194250.0
+Marketing,Product Launch Campaign,142500,01/18/2023,MKT02,Digital + field launch mix,149625.0
+Operations,Warehouse Automation,225000,02/05/2023,OPS03,Robotics pilot for hub,236250.0
+IT,Cloud Migration Wave 2,198500,02/16/2023,ITE04,Lift-and-shift workloads,208425.0
+HR,Leadership Training Cohort,36500,02/24/2023,HRS05,Expand manager academy,38325.0
+Sales,Territory Expansion,118000,03/07/2023,SAL06,Add midwest reps,123900.0
+R&D,Prototype Testing,87000,03/14/2023,RND07,Thermal lab validation,91350.0
+Procurement,Supplier Risk Review,26500,03/21/2023,PRC08,Scorecard refresh,27825.0
+Customer Success,Onboarding Playbooks,45500,04/03/2023,CSX09,Improve adoption decks,47775.0
+Finance,Audit Preparedness,64000,04/11/2023,FIN10,Controls walkthrough,67200.0
+Marketing,Brand Awareness Study,52250,04/19/2023,MKT11,Panel + focus groups,54862.5
+Operations,Fleet Modernization,310000,05/02/2023,OPS12,Replace diesel vans,325500.0
+IT,Security Hardening,88000,05/10/2023,ITE13,Zero-trust rollout,92400.0
+HR,Engagement Survey,28500,05/18/2023,HRS14,Pulse survey platform,29925.0
+Sales,Channel Enablement,76000,05/26/2023,SAL15,Partner demo labs,79800.0
+R&D,Materials Research,134000,06/08/2023,RND16,Composite trials,140700.0
+Procurement,Contract Lifecycle Tool,42000,06/19/2023,PRC17,Workflow digitization,44100.0
+Customer Success,Renewal Health Check,38500,06/27/2023,CSX18,Automation dashboards,40425.0
+Finance,Expense Policy Update,24500,07/06/2023,FIN19,Policy comms,25725.0
+Marketing,ABM Pilot,90500,07/14/2023,MKT20,Target 40 accounts,95025.0
+Operations,Inventory Buffer,158000,07/25/2023,OPS21,Seasonal build,165900.0
+IT,Data Warehouse Upgrade,174500,08/03/2023,ITE22,Columnar storage,183225.0
+HR,Campus Recruiting,49500,08/11/2023,HRS23,Fall events,51975.0
+Sales,Incentive Plan Refresh,38500,08/22/2023,SAL24,SPIFF alignment,40425.0
+R&D,User Research,67500,09/05/2023,RND25,New personas,70875.0
+Procurement,Logistics Bid,58000,09/14/2023,PRC26,3PL rebid,60900.0
+Customer Success,Community Portal,81000,09/25/2023,CSX27,Self-service launch,85050.0
+Finance,Scenario Modeling,132000,10/06/2023,FIN28,Macro sensitivity,138600.0
+Marketing,Content Syndication,61500,10/16/2023,MKT29,Thought leadership,64575.0

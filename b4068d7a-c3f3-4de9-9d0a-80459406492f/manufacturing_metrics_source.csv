@@ -1,0 +1,21 @@
+Line,UnitsProduced,DefectCount,Date
+Assembly A,1280,23,2024-05-01
+Assembly B,1405,19,2024-05-01
+Assembly C,1190,31,2024-05-02
+Assembly D,1325,15,2024-05-02
+Assembly E,1250,28,2024-05-03
+Assembly A,1330,14,2024-05-03
+Assembly B,1375,22,2024-05-04
+Assembly C,1215,18,2024-05-04
+Assembly D,1290,26,2024-05-05
+Assembly E,1265,9,2024-05-05
+Assembly A,1305,12,2024-05-06
+Assembly B,1420,16,2024-05-06
+Assembly C,1200,29,2024-05-07
+Assembly D,1310,11,2024-05-07
+Assembly E,1240,25,2024-05-08
+Assembly A,1345,10,2024-05-08
+Assembly B,1390,21,2024-05-09
+Assembly C,1185,34,2024-05-09
+Assembly D,1320,13,2024-05-10
+Assembly E,1275,17,2024-05-10

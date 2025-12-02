@@ -1,0 +1,4 @@
+File: training_clip.wav
+Length: ~12 seconds
+Description: Simple multi-tone audio useful for testing playback speed adjustments in VLC.
+Recommended use: Load in VLC, then change default playback speed in preferences to 1.5x and play this clip to confirm it sticks.

@@ -1,0 +1,29 @@
+Region,Units_Sold,Sale_Date,Product_ID,Salesperson,Sales_Channel,Product_Name
+North,845,01/05/2023,PR201,Alicia Patel,Online,Smart Thermostat
+East,1290,01/09/2023,PR214,Tomás Reid,Retail,Noise-Cancel Headphones
+South,640,01/12/2023,PR305,Mia Gordon,Partner,Outdoor Camera
+West,2150,01/18/2023,PR412,Evan Brooks,Retail,Smart Lock
+Central,980,01/23/2023,PR523,Carla Nguyen,Online,Air Purifier
+North,1575,02/03/2023,PR634,Isaiah Coles,Online,WiFi Router
+East,2305,02/11/2023,PR745,Eun Park,Wholesale,Video Doorbell
+South,910,02/17/2023,PR856,Brooke Allen,Retail,Smart Speaker
+West,3120,02/26/2023,PR967,Jamie Lin,Online,4K Action Cam
+Central,1185,03/04/2023,PR178,Omar Kelly,Retail,Mesh Beacon
+North,560,03/10/2023,PR289,Leah Ortiz,Partner,Portable SSD
+East,2680,03/18/2023,PR390,Victor Shah,Online,VR Headset
+South,730,03/24/2023,PR401,Diana King,Retail,Smart Display
+West,1940,03/30/2023,PR512,Hugo Ramos,Wholesale,Gaming Monitor
+Central,870,04/06/2023,PR623,Priya Menon,Online,Fitness Tracker
+North,2425,04/12/2023,PR734,Colin Sosa,Retail,Laptop Dock
+East,995,04/20/2023,PR845,Tina Gu,Partner,Portable Projector
+South,2205,04/28/2023,PR956,Aaron Holt,Online,Drone Bundle
+West,610,05/05/2023,PR067,Zoe Banks,Retail,Smart Plug Kit
+Central,2780,05/11/2023,PR088,Harvey Cole,Wholesale,Conference Cam
+North,1340,05/19/2023,PR199,Eliza Trent,Online,Rugged Tablet
+East,3025,05/27/2023,PR210,Marcos Vega,Retail,Enterprise Switch
+South,1545,06/02/2023,PR321,Lila James,Partner,Solar Charger
+West,880,06/09/2023,PR432,Quinn Pope,Online,Smart Projector
+Central,2355,06/15/2023,PR543,Yara Steele,Retail,Interactive Kiosk
+North,970,06/22/2023,PR654,Andre Lewis,Wholesale,Streaming Stick
+East,1875,06/28/2023,PR765,Nina Patel,Online,Smart Hub
+South,2610,07/05/2023,PR876,Callum Price,Retail,POS Terminal

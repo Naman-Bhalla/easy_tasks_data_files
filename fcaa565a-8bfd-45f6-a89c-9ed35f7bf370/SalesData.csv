@@ -1,0 +1,26 @@
+ProductID,ProductName,Region,Quantity,UnitPrice,DiscountRate,TaxRate
+1,VoltPhone X1,North,85,699.99,0.08,0.07
+2,VoltPhone Lite,South,120,549.50,0.05,0.07
+3,VoltPhone Max,West,60,799.00,0.10,0.07
+4,TerraTab 10,East,95,429.00,0.07,0.06
+5,TerraTab Mini,North,140,319.50,0.06,0.06
+6,NovaBook Air,South,55,979.99,0.09,0.08
+7,NovaBook Pro,West,42,1299.00,0.12,0.08
+8,SoundSphere Home,East,110,249.99,0.05,0.07
+9,SoundSphere Mini,North,150,149.50,0.04,0.07
+10,PixelCam Pro,South,70,589.00,0.11,0.06
+11,PixelCam Lite,West,88,369.99,0.09,0.06
+12,CloudWatch Active,East,130,279.50,0.06,0.05
+13,CloudWatch Band Leather,North,95,49.99,0.05,0.05
+14,CloudWatch Band Sport,South,125,39.50,0.04,0.05
+15,NovaBook Sleeve 15in,West,80,34.99,0.03,0.05
+16,NovaBook Dock,East,58,129.00,0.08,0.06
+17,VoltPhone Fast Charger,North,160,29.50,0.02,0.05
+18,VoltPhone Wireless Pad,South,145,44.99,0.05,0.05
+19,VoltPhone Case Rugged,West,115,24.99,0.03,0.05
+20,VoltPhone Case Clear,East,135,19.99,0.04,0.05
+21,TerraTab Stylus,North,90,59.99,0.07,0.06
+22,TerraTab Keyboard Cover,South,72,119.50,0.09,0.06
+23,SoundSphere Travel Case,West,65,34.50,0.05,0.05
+24,PixelCam Tripod Kit,East,75,69.99,0.06,0.05
+25,PixelCam Lens Pack,North,50,149.00,0.08,0.05

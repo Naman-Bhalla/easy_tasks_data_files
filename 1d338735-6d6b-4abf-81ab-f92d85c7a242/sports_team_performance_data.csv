@@ -1,0 +1,17 @@
+Player ID,Sport,Goals/Points,Assists,Games Played,Salary,Position,Injury Days
+P1001,Soccer,18,7,24,4200000,Forward,5
+P1002,Soccer,9,12,26,2850000,Midfielder,12
+P1003,Soccer,5,4,15,1950000,Defender,33
+P1004,Soccer,3,1,12,1100000,Goalkeeper,4
+P2001,Basketball,24,9,30,7200000,Guard,2
+P2002,Basketball,30,11,32,8600000,Forward,8
+P2003,Basketball,12,18,34,6500000,Guard,41
+P2004,Basketball,15,7,28,5400000,Center,0
+P3001,Hockey,27,21,38,6100000,Winger,16
+P3002,Hockey,19,17,40,5800000,Center,9
+P3003,Hockey,11,14,36,4700000,Defenseman,25
+P3004,Hockey,4,9,30,3300000,Goalie,35
+P4001,Baseball,22,6,150,5100000,Outfielder,7
+P4002,Baseball,14,10,148,4900000,Infielder,29
+P4003,Baseball,31,4,155,5900000,Designated Hitter,18
+P4004,Baseball,7,12,142,4500000,Catcher,38

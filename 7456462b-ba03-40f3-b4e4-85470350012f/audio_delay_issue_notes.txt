@@ -1,0 +1,16 @@
+Project: Documentary rough cut
+Clip: sample_av_desync.mp4
+
+Background:
+- During the on-location shoot the camera operator recorded audio on a separate recorder. When the footage was assembled, the dialogue consistently landed about 200 ms ahead of the video.
+- The issue is noticeable in interview sections where lip movements do not align with the words.
+
+Task for the recording:
+1. Open sample_av_desync.mp4 in VLC to verify the desynchronization.
+2. Go to VLC Preferences > Audio.
+3. Set "Audio desynchronization compensation" to -200 ms and save, so every future playback uses the corrected offset.
+4. Replay a portion of the clip to confirm lips and dialogue match better.
+
+Notes:
+- The clip is just under 15 seconds and loops color bars with a tone, making it easy to hear if the audio is still ahead of the visuals.
+- Changing the compensation in Preferences applies the fix globally, which is required for the entire edit review session.

@@ -1,0 +1,23 @@
+Product ID,Product Name,Category,Reorder Point,Stock Level,Sale Price
+EL-1001,Smart Speaker,Electronics,15,32,129.99
+EL-1002,Noise-Canceling Headphones,Electronics,20,18,199.50
+EL-1003,4K Streaming Stick,Electronics,25,40,59.99
+EL-1004,Wireless Router,Electronics,18,12,149.00
+EL-1005,Fitness Tracker,Electronics,22,28,99.95
+EL-1006,Gaming Keyboard,Electronics,16,19,129.00
+EL-1007,Portable Projector,Electronics,14,10,349.99
+CL-2001,Denim Jacket,Clothing,10,16,79.50
+CL-2002,Athletic Sneakers,Clothing,18,22,110.00
+CL-2003,Winter Coat,Clothing,12,9,159.99
+CL-2004,Cotton T-Shirt,Clothing,30,55,24.00
+CL-2005,Yoga Pants,Clothing,20,26,54.99
+CL-2006,Leather Belt,Clothing,14,17,45.00
+CL-2007,Wool Scarf,Clothing,12,14,39.95
+HM-3001,Ceramic Vase,Home,10,15,44.00
+HM-3002,LED Floor Lamp,Home,16,18,89.99
+HM-3003,Air Purifier,Home,14,11,179.00
+HM-3004,Nonstick Cookware Set,Home,20,24,129.00
+HM-3005,Memory Foam Pillow,Home,25,34,69.50
+HM-3006,Bath Towel Set,Home,18,21,49.99
+HM-3007,Espresso Maker,Home,10,8,249.00
+HM-3008,Glass Storage Set,Home,22,30,59.50

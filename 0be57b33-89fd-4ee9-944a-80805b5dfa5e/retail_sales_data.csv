@@ -1,0 +1,19 @@
+Month,Product,Units Sold,Price per Unit,Total Sales,Cost,Product Category
+Jan,Wireless Earbuds,120,79.99,,6240.00,Electronics
+Jan,Smart Blender,80,129.00,,6800.00,Home & Kitchen
+Jan,Camping Tent,60,199.00,,8100.00,Outdoor Gear
+Feb,Wireless Earbuds,110,79.99,,5720.00,Electronics
+Feb,Smart Blender,75,129.00,,6375.00,Home & Kitchen
+Feb,Camping Tent,65,199.00,,8840.00,Outdoor Gear
+Mar,Wireless Earbuds,140,81.50,,7420.00,Electronics
+Mar,Smart Blender,90,131.50,,7740.00,Home & Kitchen
+Mar,Camping Tent,70,205.00,,9660.00,Outdoor Gear
+Apr,Wireless Earbuds,150,81.50,,7950.00,Electronics
+Apr,Smart Blender,95,131.50,,8170.00,Home & Kitchen
+Apr,Camping Tent,75,205.00,,10350.00,Outdoor Gear
+May,Wireless Earbuds,135,82.75,,7290.00,Electronics
+May,Smart Blender,88,133.25,,7656.00,Home & Kitchen
+May,Camping Tent,72,205.00,,10008.00,Outdoor Gear
+Jun,Wireless Earbuds,160,83.50,,8720.00,Electronics
+Jun,Smart Blender,100,134.00,,8800.00,Home & Kitchen
+Jun,Camping Tent,78,210.00,,10920.00,Outdoor Gear

@@ -1,0 +1,27 @@
+Donor ID,Donation Amount,Cause,Date,Frequency,Thanks Sent
+DNR001,12000,Education,2023-01-05,Monthly,Yes
+DNR002,7500,Hunger,2023-01-12,One-time,No
+DNR003,54000,Health,2023-01-17,Monthly,Yes
+DNR004,8600,Education,2023-02-04,Monthly,Yes
+DNR005,62000,Health,2023-03-02,One-time,Yes
+DNR006,14500,Hunger,2023-03-09,Monthly,No
+DNR007,9800,Education,2023-03-15,One-time,Yes
+DNR008,25000,Health,2023-04-03,Monthly,Yes
+DNR009,41000,Education,2023-04-10,Monthly,No
+DNR010,6700,Hunger,2023-04-20,One-time,No
+DNR011,52000,Education,2023-05-01,Monthly,Yes
+DNR012,32000,Hunger,2023-05-06,Monthly,Yes
+DNR013,18000,Health,2023-05-14,One-time,Yes
+DNR014,8900,Education,2023-06-05,Monthly,No
+DNR015,30000,Hunger,2023-06-11,One-time,Yes
+DNR016,46000,Health,2023-06-20,Monthly,Yes
+DNR017,9900,Hunger,2023-07-02,One-time,No
+DNR018,27500,Education,2023-07-09,Monthly,Yes
+DNR019,12500,Health,2023-07-18,Monthly,Yes
+DNR020,8800,Hunger,2023-08-05,One-time,No
+DNR021,53000,Education,2023-08-12,Monthly,Yes
+DNR022,10200,Health,2023-08-22,Monthly,Yes
+DNR023,15800,Hunger,2023-09-03,One-time,Yes
+DNR024,6400,Education,2023-09-09,Monthly,No
+DNR025,48500,Health,2023-10-01,One-time,Yes
+DNR026,5600,Hunger,2023-10-15,Monthly,No

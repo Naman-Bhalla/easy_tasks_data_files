@@ -1,0 +1,25 @@
+Product,Quarter,Sales_Amount,Target_Sales,Region
+Aurora Speaker,Q1,185000,178000,North
+Aurora Speaker,Q2,196500,189000,East
+Aurora Speaker,Q3,207200,200000,South
+Aurora Speaker,Q4,223400,215000,West
+Pulse Headphones,Q1,142000,138000,North
+Pulse Headphones,Q2,151800,149000,East
+Pulse Headphones,Q3,164250,158000,South
+Pulse Headphones,Q4,172900,168000,West
+Nimbus Drone,Q1,235500,240000,North
+Nimbus Drone,Q2,248300,245000,East
+Nimbus Drone,Q3,259900,255000,South
+Nimbus Drone,Q4,271000,265000,West
+Lumen Smart Lamp,Q1,118400,120000,North
+Lumen Smart Lamp,Q2,125600,126000,East
+Lumen Smart Lamp,Q3,133900,132000,South
+Lumen Smart Lamp,Q4,139500,140000,West
+Echo Fitness Band,Q1,167800,165000,North
+Echo Fitness Band,Q2,176400,172000,East
+Echo Fitness Band,Q3,184700,181000,South
+Echo Fitness Band,Q4,191200,195000,West
+Horizon VR Kit,Q1,212300,210000,North
+Horizon VR Kit,Q2,223100,218000,East
+Horizon VR Kit,Q3,234800,230000,South
+Horizon VR Kit,Q4,245600,240000,West

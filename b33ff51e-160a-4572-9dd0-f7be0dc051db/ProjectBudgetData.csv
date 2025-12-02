@@ -1,0 +1,27 @@
+Task ID,Description,Phase,Allocated Budget,Spent,Hours Allotted,Actual Hours
+TASK001,Kickoff Meeting Coordination,Planning,5000,4600,40,38
+TASK002,Stakeholder Interviews,Planning,7200,6800,60,64
+TASK003,Requirements Documentation,Planning,9500,9100,70,72
+TASK004,Solution Architecture Draft,Design,14000,13600,90,94
+TASK005,UX Wireframing,Design,11000,10500,75,70
+TASK006,Vendor Sourcing,Procurement,8500,8700,55,60
+TASK007,Contract Negotiations,Procurement,12500,12900,65,68
+TASK008,Platform Setup,Development,21000,20800,120,124
+TASK009,Backend API Sprint 1,Development,24000,25200,130,138
+TASK010,Backend API Sprint 2,Development,24500,23900,130,126
+TASK011,Frontend Module A,Development,20000,19800,115,112
+TASK012,Frontend Module B,Development,20500,21400,115,120
+TASK013,Integration Setup,Development,18000,17400,100,102
+TASK014,Data Cleansing Scripts,Development,16000,15800,95,96
+TASK015,Test Plan Development,Testing,9000,8600,70,68
+TASK016,Regression Test Cycle 1,Testing,15000,15400,110,118
+TASK017,Performance Testing,Testing,13500,13900,95,98
+TASK018,Security Audit Support,Testing,12000,11700,80,83
+TASK019,Training Material Development,Training,10000,9400,60,58
+TASK020,Pilot Training Sessions,Training,10800,11200,65,70
+TASK021,Cutover Runbook,Deployment,9500,9200,55,54
+TASK022,Production Deployment,Deployment,18000,18400,85,90
+TASK023,Hypercare Support Shift 1,Support,8000,7800,50,48
+TASK024,Hypercare Support Shift 2,Support,8200,8350,50,52
+TASK025,Post-Deployment Survey,Support,6000,5800,35,34
+TASK026,Project Closure Report,Closing,7000,6900,40,42

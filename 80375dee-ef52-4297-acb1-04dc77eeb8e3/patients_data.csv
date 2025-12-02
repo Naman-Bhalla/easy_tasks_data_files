@@ -1,0 +1,16 @@
+PatientID,Age,BloodPressure,Diagnosis
+P001,24,112,Normal
+P002,37,128,Elevated
+P003,45,142,Hypertension
+P004,58,155,Hypertension
+P005,63,138,Elevated
+P006,29,118,Normal
+P007,51,134,Elevated
+P008,67,172,Hypertension
+P009,74,165,Hypertension
+P010,33,122,Elevated
+P011,41,190,Hypertension
+P012,26,108,Normal
+P013,60,147,Hypertension
+P014,53,95,Normal
+P015,79,200,Hypertension

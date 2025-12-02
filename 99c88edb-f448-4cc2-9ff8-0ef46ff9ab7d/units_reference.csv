@@ -1,0 +1,8 @@
+Energy_Type,Supply_Source,Unit_Symbol,Typical_Use,Target_Notes,Dropdown_Order
+Solar,Rooftop PV arrays,kWh,On-site generation,Use for daylight hours,1
+Wind,Micro turbines,kWh,Peak offset,Track gusty days,2
+Hydro,Run-of-river turbine,kWh,Facilities near canal,Monitor flow alerts,3
+Biomass,Pellet boilers,kWh,Process steam,Blend with gas backup,4
+Geothermal,Deep loop wells,kWh,Baseline HVAC,Stable transfer,5
+Natural Gas,Utility pipeline,kWh,High temperature loads,Check leak logs,6
+Grid Import,Regional utility,kWh,Top-off purchases,Align with TOU rates,7

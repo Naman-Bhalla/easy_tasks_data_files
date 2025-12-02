@@ -1,0 +1,29 @@
+Patient ID,Room,Treatment,Days Admitted,Cost per Day
+PT1001,Emergency-101,Trauma Evaluation,2,1850
+PT1002,Emergency-103,Stroke Observation,3,2100
+PT1003,Emergency-104,Cardiac Monitoring,1,2400
+PT1004,Emergency-105,Respiratory Support,4,1900
+PT1005,Emergency-106,Sepsis Management,5,2300
+PT1006,Emergency-107,Burn Stabilization,6,2650
+PT1007,Emergency-108,Poisoning Detox,2,1750
+PT1008,Emergency-109,Acute Asthma Care,3,1850
+PT1009,Emergency-110,Neuro Observation,2,2200
+PT1010,Emergency-111,Cardio Enzyme Watch,1,2050
+PT1011,Surgery-201,Appendectomy Recovery,5,3250
+PT1012,Surgery-202,Knee Replacement Rehab,7,4100
+PT1013,Surgery-203,Heart Bypass Follow-up,9,5200
+PT1014,Surgery-204,Hip Reconstruction,8,4300
+PT1015,Surgery-205,Gallbladder Removal,4,3100
+PT1016,Surgery-206,Hernia Repair,3,2800
+PT1017,Surgery-207,Spinal Fusion Care,10,4800
+PT1018,Surgery-208,Tumor Resection,12,5600
+PT1019,Surgery-209,Bariatric Surgery,11,4500
+PT1020,Surgery-210,Rotator Cuff Repair,6,3600
+PT1021,Pediatrics-301,Neonatal Observation,5,2100
+PT1022,Pediatrics-302,Asthma Management,4,1950
+PT1023,Pediatrics-303,Post-op Tonsillectomy,3,1800
+PT1024,Pediatrics-304,Diabetes Stabilization,7,2200
+PT1025,Pediatrics-305,Seizure Evaluation,6,2350
+PT1026,Pediatrics-306,Oncology Infusion,8,2600
+PT1027,Pediatrics-307,Orthopedic Casting,2,1700
+PT1028,Pediatrics-308,Infectious Disease Care,9,2400

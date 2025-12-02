@@ -1,0 +1,24 @@
+StudentID,Subject,Score,Term,Grade
+S001,Math,95,Term 1,A
+S002,Science,88,Term 1,B
+S003,Math,76,Term 1,C
+S004,Science,92,Term 1,A
+S005,Math,84,Term 1,B
+S006,Science,67,Term 1,D
+S007,Math,73,Term 2,C
+S008,Science,81,Term 2,B
+S009,Math,64,Term 2,D
+S010,Science,78,Term 2,C
+S011,Math,89,Term 2,B
+S012,Science,91,Term 2,A
+S013,Math,55,Term 2,F
+S014,Science,87,Term 3,B
+S015,Math,93,Term 3,A
+S016,Science,82,Term 3,B
+S017,Math,68,Term 3,D
+S018,Science,74,Term 3,C
+S019,Math,85,Term 3,B
+S020,Science,97,Term 3,A
+S021,Math,90,Term 3,A
+S022,Science,79,Term 3,C
+S023,Math,88,Term 3,B

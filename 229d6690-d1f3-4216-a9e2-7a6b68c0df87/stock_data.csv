@@ -1,0 +1,31 @@
+Item ID,Item Name,Category,Stock Level,Reorder Point,Supplier
+7201,CNC Drive Belt,Maintenance Parts,180,120,MotionCraft Industries
+7202,Servo Motor Kit,Control Systems,62,70,LogicWave Automation
+7203,Copper Wire Spool,Electronics,415,280,CircuitSource Ltd
+7204,Safety Helmet HD,Safety Gear,360,240,ProGuard Safety
+7205,Industrial Solvent Drum,Consumables,88,110,ChemCore Distributors
+7206,Carbon Steel Plate 5mm,Raw Materials,275,200,AlloyWorks Supply
+7207,Hydraulic Hose 3/4in,Hardware,208,150,AirLine Components
+7208,Optical Sensor Array,Electronics,96,80,Quantum Sensors
+7209,Pallet Stretch Film,Packaging,1280,930,PakSource Logistics
+7210,Lithium UPS Battery,Electronics,34,55,VoltEdge Energy
+7211,Grease Fitting Pack,Maintenance Parts,540,370,SealTech Partners
+7212,Formed Steel Bracket,Hardware,124,95,PrecisionMount Works
+7213,Smart PLC Module,Control Systems,46,60,LogicWave Automation
+7214,Industrial Fan Blade,Castings,152,110,FerroForge Metals
+7215,Machine Coolant Drum,Lubricants,265,180,GlideFlow Fluids
+7216,Thermal Insulation Sheet,Raw Materials,335,250,AlloyWorks Supply
+7217,Nitrile Safety Gloves,Safety Gear,540,330,ProGuard Safety
+7218,Precision Torque Wrench,Hardware,90,85,MotionCraft Industries
+7219,Steel Rivet Pack,Fasteners,1780,1150,BoltCo Industrial
+7220,Silicone O-Ring Set,Maintenance Parts,460,340,SealTech Partners
+7221,Emergency Stop Button,Control Systems,59,65,FlowLogic Ltd
+7222,Fiber Optic Cable Kit,Electronics,104,75,CircuitSource Ltd
+7223,Polymer Powder Coat,Consumables,115,95,ChemCore Distributors
+7224,Pallet ID Label Roll,Packaging,780,620,PakSource Logistics
+7225,Stainless Lock Washer,Fasteners,920,700,BoltCo Industrial
+7226,Fire-Retardant Jacket,Safety Gear,310,260,ProGuard Safety
+7227,Heat Shrink Tubing Set,Electronics,248,170,VoltEdge Energy
+7228,CNC Coolant Filter,Maintenance Parts,132,95,PureFlow Filtration
+7229,Desiccant Pack 50g,Packaging,795,610,PakSource Logistics
+7230,Heat-Resistant Cable Tie,Safety Gear,402,320,ProGuard Safety

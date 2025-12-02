@@ -1,0 +1,21 @@
+Shift,MachineID,Output,Waste,Downtime,Operator,Department
+1,1,3200,120,1.5,Alex Morgan,A
+2,2,4100,95,0.5,Priya Desai,B
+3,3,2750,180,3.0,Ethan Brooks,A
+4,4,3600,140,2.0,Lena Ortiz,B
+5,5,4950,80,0.0,Noah Chen,A
+6,1,2850,150,4.5,Alex Morgan,B
+7,2,3300,110,1.0,Priya Desai,A
+8,3,4700,60,0.0,Ethan Brooks,B
+9,4,2600,190,5.5,Lena Ortiz,A
+10,5,3800,135,2.5,Noah Chen,B
+11,1,4200,75,0.0,Alex Morgan,A
+12,2,3050,165,6.5,Priya Desai,B
+13,3,3550,130,1.5,Ethan Brooks,A
+14,4,4400,90,0.5,Lena Ortiz,B
+15,5,2100,200,7.0,Noah Chen,A
+16,1,3180,105,1.0,Alex Morgan,B
+17,2,5000,55,0.0,Priya Desai,A
+18,3,2950,160,4.0,Ethan Brooks,B
+19,4,3450,145,2.5,Lena Ortiz,A
+20,5,4650,70,0.0,Noah Chen,B

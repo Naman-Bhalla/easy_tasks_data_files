@@ -1,0 +1,23 @@
+Patient ID,Name,Age,Treatment,Cost,Date of Visit
+PT-1001,Ava Morales,27,Physical Therapy,185.0,2024-01-05
+PT-1002,Liam Chen,33,Physical Therapy,260.0,2024-01-12
+PT-1003,Noah Gallagher,41,Cardiac Rehab,1420.0,2024-01-18
+PT-1004,Sophia Reyes,38,Diabetes Management,860.0,2024-01-22
+PT-1005,Isabella Patel,52,Hypertension Control,540.0,2024-01-25
+PT-1006,Mason Carter,46,Cardiac Rehab,1680.0,2024-02-01
+PT-1007,Emma Brooks,57,Orthopedic Rehab,920.0,2024-02-04
+PT-1008,Ethan Price,63,Respiratory Therapy,730.0,2024-02-08
+PT-1009,Mia Delgado,29,Mental Health,310.0,2024-02-13
+PT-1010,Lucas Fleming,35,Diabetes Management,790.0,2024-02-16
+PT-1011,Harper Singh,60,Hypertension Control,605.0,2024-02-20
+PT-1012,Evelyn Foster,44,Mental Health,415.0,2024-02-23
+PT-1013,Benjamin Ortiz,55,Respiratory Therapy,680.0,2024-02-27
+PT-1014,Oliver Becker,49,Orthopedic Rehab,1015.0,2024-03-02
+PT-1015,Charlotte Nguyen,31,Physical Therapy,240.0,2024-03-05
+PT-1016,Henry Wallace,68,Cardiac Rehab,1890.0,2024-03-09
+PT-1017,Amelia Brooks,73,Cardiac Rehab,2050.0,2024-03-12
+PT-1018,Elijah Kim,58,Diabetes Management,920.0,2024-03-16
+PT-1019,Abigail Stone,47,Hypertension Control,575.0,2024-03-18
+PT-1020,Logan Pierce,26,Physical Therapy,195.0,2024-03-21
+PT-1021,Eleanor Silva,64,Respiratory Therapy,810.0,2024-03-25
+PT-1022,Daniel Romero,53,Orthopedic Rehab,980.0,2024-03-28

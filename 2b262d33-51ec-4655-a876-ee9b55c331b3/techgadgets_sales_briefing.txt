@@ -1,0 +1,36 @@
+TechGadgets Inc. Sales Report Prep Notes
+========================================
+
+Overview
+--------
+- Use the 25-row dataset in `techgadgets_sales_data.csv` to populate the "Sales Data" sheet.
+- Map columns as: Product -> A, Units Sold -> B, Unit Price -> C, leave D-F for formulas, Category -> G, Order Date -> H.
+- Keep row 1 for headers and place the merged title (A1:G1) before entering the header labels on row 2 if you prefer extra spacing.
+
+Formulas & Logic
+----------------
+- Revenue (column D): `=B2*C2` and fill down through row 26.
+- Suggested discount tiers (nested IF in column E referencing Units Sold):
+  `=IF(B2>=60,0.12,IF(B2>=30,0.09,IF(B2>=15,0.07,IF(B2>=8,0.05,0.03))))`
+  Adjust if you want different thresholds, but keep the output as decimals for the conditional formatting.
+- Net Revenue (column F): `=D2*(1-E2)`.
+- Sum total revenue in D27 with `=SUM(D2:D26)` so the Summary sheet can reference `=Sales Data!$D$27`.
+
+Pivot, Charts, and Formatting
+-----------------------------
+- Build a pivot table (Insert > PivotTable) from A1:H26 and drag Product to Rows and Revenue to Values to summarize totals by product for the bar chart.
+- Base the pie chart on a small summary table (e.g., SUMIFS by Category) so each slice matches Electronics, Accessories, and Software.
+- For the trend line, aggregate revenue by month using the Order Date column (a pivot table or SUMIFS with `EOMONTH`/`TEXT` works well) and plot it on the Summary sheet.
+- Apply the requested conditional formatting rules on Net Revenue (column F):
+  * Green fill for values > 1000
+  * Yellow fill for 500–1000
+  * Red fill for values < 500
+- Set bar chart fill to a blue tone and the pie slices to reds/pinks to match the prompt.
+
+Cross-Sheet Tips
+----------------
+- Name the sheets exactly "Sales Data" and "Summary".
+- When referencing the total revenue on Summary!B3, use an absolute reference (`=Sales Data!$D$27`).
+- Ensure the Summary sheet title "Executive Summary" merges cells A1:E1, centers the text, and uses a bold style.
+
+These notes plus the CSV should give you everything needed to complete the recording quickly without hunting for data.

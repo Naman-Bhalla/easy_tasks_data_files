@@ -1,0 +1,21 @@
+LoanID,Borrower,Loan Type,Principal,Interest Rate (%),Term (months)
+L001,Harbor Freight Logistics,Business,85000,6.5,60
+L002,Marina Ellis,Personal,24000,5.2,48
+L003,Northwind Design Studio,Business,56000,7.1,72
+L004,Trent Garner,Personal,18000,4.6,36
+L005,River City Fitness,Business,72000,6.9,84
+L006,Sophia Patel,Personal,32000,5.8,60
+L007,Cobalt Analytics,Business,95000,6.3,96
+L008,Evan Mitchell,Personal,27000,4.9,42
+L009,Sunrise Catering,Business,64000,7.4,66
+L010,Lucia Romero,Personal,22000,5.1,54
+L011,Metro Courier Cooperative,Business,58000,6.7,72
+L012,Nadia Brooks,Personal,26000,4.5,48
+L013,Blue Horizon Outfitters,Business,88000,6.8,90
+L014,Caleb Freeman,Personal,19500,4.2,30
+L015,Heritage Dental Group,Business,73000,6.1,60
+L016,Olivia Chen,Personal,30500,5.4,55
+L017,Pinnacle Event Services,Business,67000,7.0,78
+L018,Daniel Ortiz,Personal,28500,4.8,50
+L019,Vertex IT Partners,Business,91000,6.6,88
+L020,Maya Singh,Personal,25000,5.0,45

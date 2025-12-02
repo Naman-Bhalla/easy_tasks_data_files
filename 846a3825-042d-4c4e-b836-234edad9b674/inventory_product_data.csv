@@ -1,0 +1,29 @@
+SKU,Product Name,Category,Stock Level,Reorder Point,Sales Last Month,Cost Per Unit,Revenue Per Unit
+ELEC-001,Smart Speaker,Electronics,120,60,85,55.25,89.99
+ELEC-002,Noise-Canceling Headphones,Electronics,80,50,70,78.9,129.99
+ELEC-003,4K Streaming Stick,Electronics,150,90,110,32.5,59.99
+HOME-101,Memory Foam Pillow,Home Goods,200,100,140,18.0,39.99
+HOME-102,Aromatherapy Diffuser,Home Goods,95,60,75,21.5,49.95
+HOME-103,Induction Cooktop,Home Goods,40,45,32,112.0,189.0
+GROC-201,Organic Granola,Grocery,180,80,160,3.2,6.99
+GROC-202,Cold Brew Coffee,Grocery,70,70,68,7.75,12.5
+GROC-203,Gluten-Free Pasta,Grocery,50,65,55,2.9,5.5
+APP-301,Performance Running Shoes,Apparel,65,40,52,48.0,99.0
+APP-302,Stretch Jeans,Apparel,130,70,90,22.0,58.0
+APP-303,Winter Parka,Apparel,35,60,28,68.0,159.0
+OUT-401,Camping Tent,Outdoor,90,50,60,96.0,189.5
+OUT-402,Insulated Water Bottle,Outdoor,210,120,180,9.75,24.0
+OUT-403,Hiking Backpack,Outdoor,55,45,47,53.0,109.0
+BEAUT-501,Vitamin C Serum,Beauty,115,80,98,14.25,34.0
+BEAUT-502,Organic Shampoo,Beauty,160,90,130,6.5,16.5
+BEAUT-503,Matte Lipstick,Beauty,85,70,72,5.1,18.0
+KIDS-601,STEM Robot Kit,Kids,45,50,38,42.0,89.0
+KIDS-602,Storybook Collection,Kids,140,90,95,8.5,19.99
+KIDS-603,Plush Toy,Kids,190,100,150,4.4,14.0
+OFF-701,Wireless Keyboard,Office,75,55,60,27.0,64.0
+OFF-702,Ergonomic Chair,Office,30,40,28,135.0,249.0
+OFF-703,Standing Desk,Office,25,35,20,210.0,449.0
+OFF-704,Gel Pens Pack,Office,260,120,220,3.1,7.5
+HLTH-801,Fitness Tracker,Health,88,60,70,44.0,119.0
+HLTH-802,Smart Scale,Health,68,50,55,33.0,89.0
+HLTH-803,Massage Gun,Health,52,55,48,72.0,179.0

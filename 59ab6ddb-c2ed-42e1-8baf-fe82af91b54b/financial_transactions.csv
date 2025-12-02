@@ -1,0 +1,41 @@
+Account,Category,Amount,Date
+Product Sales,Revenue,85000,2023-01-05
+Subscription Fees,Revenue,42000,2023-01-20
+Consulting Services,Revenue,28000,2023-02-03
+Licensing Deals,Revenue,36000,2023-02-18
+Product Sales,Revenue,91000,2023-03-09
+Subscription Fees,Revenue,43000,2023-03-25
+Consulting Services,Revenue,31000,2023-04-12
+Product Sales,Revenue,97000,2023-05-07
+Subscription Fees,Revenue,45000,2023-05-21
+Consulting Services,Revenue,32000,2023-06-04
+Licensing Deals,Revenue,37000,2023-06-22
+Product Sales,Revenue,94000,2023-07-11
+Subscription Fees,Revenue,46000,2023-07-24
+Consulting Services,Revenue,33500,2023-08-08
+Product Sales,Revenue,99000,2023-09-05
+Licensing Deals,Revenue,38000,2023-09-19
+Subscription Fees,Revenue,47000,2023-10-14
+Consulting Services,Revenue,34000,2023-10-28
+Product Sales,Revenue,102000,2023-11-06
+Subscription Fees,Revenue,48000,2023-12-15
+Salaries & Wages,Expense,-62000,2023-01-31
+Rent & Facilities,Expense,-18000,2023-01-31
+Marketing Campaigns,Expense,-22000,2023-02-10
+Software Subscriptions,Expense,-9000,2023-02-25
+Travel & Client Meetings,Expense,-7500,2023-03-14
+Utilities,Expense,-4800,2023-03-28
+R&D Supplies,Expense,-15000,2023-04-16
+Insurance Premiums,Expense,-6200,2023-04-30
+Salaries & Wages,Expense,-64000,2023-05-31
+Marketing Campaigns,Expense,-25000,2023-06-18
+Rent & Facilities,Expense,-18000,2023-06-30
+Software Subscriptions,Expense,-9200,2023-07-26
+Travel & Client Meetings,Expense,-7800,2023-08-15
+Utilities,Expense,-5000,2023-08-29
+Insurance Premiums,Expense,-6500,2023-09-30
+Marketing Campaigns,Expense,-23000,2023-10-13
+Salaries & Wages,Expense,-66000,2023-10-31
+Rent & Facilities,Expense,-18200,2023-11-30
+Software Subscriptions,Expense,-9500,2023-12-12
+Utilities,Expense,-5100,2023-12-28

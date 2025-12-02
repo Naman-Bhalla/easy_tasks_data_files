@@ -1,0 +1,21 @@
+Stock Symbol,Sector,Shares Owned,Purchase Price,Current Price
+AAPL,Technology,150,125.50,172.35
+MSFT,Technology,95,210.40,318.27
+GOOGL,Communication Services,60,1435.00,1888.50
+AMZN,Consumer Discretionary,40,102.30,133.75
+TSLA,Consumer Discretionary,70,220.10,198.45
+NVDA,Technology,55,165.20,430.88
+JPM,Financials,120,100.10,144.22
+V,Financials,80,185.70,232.40
+JNJ,Health Care,90,142.35,159.11
+META,Communication Services,65,175.90,312.55
+NFLX,Communication Services,45,325.60,415.05
+DIS,Communication Services,110,118.90,88.40
+BAC,Financials,200,28.75,33.10
+PEP,Consumer Staples,75,135.50,182.95
+KO,Consumer Staples,130,56.70,61.55
+XOM,Energy,160,62.10,114.33
+PFE,Health Care,140,38.25,34.60
+TSM,Technology,100,90.80,102.45
+ORCL,Technology,85,58.30,121.25
+ADBE,Technology,50,350.15,543.80

@@ -1,0 +1,26 @@
+Record,Facility,Region,Energy_Type,kWh,Reading_Date,Meter_ID,Usage_Focus,Priority
+1,North Campus HQ,North,Solar,940,01/03/2024,MTR230015,Lighting retrofit,High
+2,Research Annex,West,Wind,4120,01/06/2024,MTR710482,Lab ventilation,Normal
+3,Distribution Hub,Central,Hydro,1180,01/09/2024,MTR511763,Material handling,High
+4,Harbor Plant,Coastal,Natural Gas,8650,01/12/2024,MTR600214,Steam generation,Critical
+5,South Data Center,South,Grid Import,2760,01/15/2024,MTR308655,Server racks,High
+6,West Retail Pavilion,West,Solar,640,01/18/2024,MTR123587,Sales floor lighting,Normal
+7,Valley Research Lab,Central,Geothermal,2050,01/21/2024,MTR472901,HVAC loop,Normal
+8,Lakeside Resort,Coastal,Hydro,3490,01/24/2024,MTR120468,Guest amenities,Normal
+9,Downtown Office Tower,East,Wind,910,01/27/2024,MTR824379,Workstations,Low
+10,Riverside Mill,North,Biomass,5320,01/30/2024,MTR565430,Kiln dryers,Critical
+11,Ridge Warehouse,Mountain,Natural Gas,7890,02/02/2024,MTR673820,Space heating,High
+12,Innovation Tech Park,East,Solar,1580,02/05/2024,MTR250987,Prototype line,Normal
+13,East Health Campus,East,Grid Import,980,02/08/2024,MTR140675,Surgical wing,High
+14,Seaside Hotel,Coastal,Wind,2880,02/11/2024,MTR381254,Guest services,Normal
+15,Mountain Ops Center,Mountain,Biomass,6400,02/14/2024,MTR999301,Boiler plant,High
+16,Logistics Yard,Central,Natural Gas,4520,02/17/2024,MTR872244,Fleet support,Normal
+17,Community Clinic,North,Solar,470,02/20/2024,MTR511064,Exterior lighting,Low
+18,Innovation Hub,West,Geothermal,2150,02/23/2024,MTR342178,Research labs,Normal
+19,Greenhouse Row,South,Biomass,1890,02/26/2024,MTR567123,Grow heaters,Normal
+20,Harbor Cold Storage,Coastal,Grid Import,3560,02/29/2024,MTR908761,Refrigeration,Critical
+21,Midtown School,East,Wind,760,03/03/2024,MTR731452,Classrooms,Normal
+22,Airport Terminal,Central,Natural Gas,9020,03/06/2024,MTR652309,Climate control,Critical
+23,Civic Center,North,Hydro,1420,03/09/2024,MTR218640,Event hall,Normal
+24,River Solar Farm,South,Solar,9950,03/12/2024,MTR990431,Grid export,High
+25,Edge Manufacturing,West,Grid Import,6700,03/15/2024,MTR441908,Assembly line,High

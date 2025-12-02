@@ -1,0 +1,19 @@
+Date,Shift,Production Line,Product,Planned Units,Actual Units,Labor Hours,Machine Hours,Downtime Minutes,Scrap Units
+2024-03-01,Shift A,Line 1,Brake Pads,1200,1158,480,435,35,28
+2024-03-01,Shift B,Line 2,Fuel Pumps,950,910,460,415,42,24
+2024-03-01,Shift C,Line 3,Suspension Arms,780,765,450,398,55,18
+2024-03-02,Shift A,Line 1,Brake Pads,1180,1212,482,440,28,26
+2024-03-02,Shift B,Line 2,Fuel Pumps,960,932,458,417,39,21
+2024-03-02,Shift C,Line 3,Suspension Arms,800,772,452,401,60,19
+2024-03-03,Shift A,Line 1,Calipers,1100,1075,475,432,33,22
+2024-03-03,Shift B,Line 2,Fuel Pumps,970,984,465,420,30,17
+2024-03-03,Shift C,Line 3,Suspension Arms,810,799,454,404,52,16
+2024-03-04,Shift A,Line 1,Brake Pads,1225,1240,483,443,26,20
+2024-03-04,Shift B,Line 2,Fuel Rails,990,958,462,419,41,25
+2024-03-04,Shift C,Line 3,Gear Housings,760,745,448,396,58,23
+2024-03-05,Shift A,Line 1,Calipers,1120,1098,476,434,34,21
+2024-03-05,Shift B,Line 2,Fuel Rails,1005,1022,468,423,29,19
+2024-03-05,Shift C,Line 3,Gear Housings,775,782,450,399,47,15
+2024-03-06,Shift A,Line 1,Brake Pads,1210,1185,481,441,31,24
+2024-03-06,Shift B,Line 2,Fuel Pumps,995,1008,467,422,27,18
+2024-03-06,Shift C,Line 3,Gear Housings,790,768,449,397,54,22

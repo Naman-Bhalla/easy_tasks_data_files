@@ -1,0 +1,21 @@
+Route,Day,Traffic Volume,Accidents,Congestion Level,Efficiency
+Redwood Express,Monday,18500,8,High,0.67
+Redwood Express,Tuesday,17800,6,Moderate,0.72
+Redwood Express,Wednesday,19050,11,Severe,0.61
+Redwood Express,Thursday,17200,7,Moderate,0.70
+Redwood Express,Friday,16800,5,Moderate,0.74
+Coastal Loop,Monday,14300,3,Low,0.82
+Coastal Loop,Tuesday,14950,4,Low,0.80
+Coastal Loop,Wednesday,15100,5,Moderate,0.78
+Coastal Loop,Thursday,14800,2,Low,0.85
+Coastal Loop,Friday,15250,3,Low,0.83
+Harbor Connector,Monday,13300,9,High,0.64
+Harbor Connector,Tuesday,12850,12,Severe,0.58
+Harbor Connector,Wednesday,13700,10,High,0.62
+Harbor Connector,Thursday,13000,8,Moderate,0.66
+Harbor Connector,Friday,13550,7,Moderate,0.68
+Valley Belt,Monday,16200,4,Moderate,0.76
+Valley Belt,Tuesday,15800,6,Moderate,0.74
+Valley Belt,Wednesday,16500,7,High,0.71
+Valley Belt,Thursday,16050,5,Moderate,0.75
+Valley Belt,Friday,17000,9,High,0.69

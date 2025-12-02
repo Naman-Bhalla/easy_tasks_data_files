@@ -1,0 +1,24 @@
+TransactionID,ItemsSoldJSON,PaymentMethod
+TXN-STO01-B01-0001,"[{""item"":""apple"", ""qty"":4, ""price"":1.50}]",cash
+TXN-STO01-B02-0002,"[{""item"":""banana"", ""qty"":6, ""price"":0.80}]",card
+TXN-STO01-B01-0003,"[{""item"":""bread"", ""qty"":3, ""price"":2.25}]",cash
+TXN-STO01-B03-0004,"[{""item"":""milk"", ""qty"":5, ""price"":1.95}]",card
+TXN-STO02-B01-0005,"[{""item"":""oranges"", ""qty"":2, ""price"":1.10}]",cash
+TXN-STO02-B02-0006,"[{""item"":""cereal"", ""qty"":7, ""price"":3.40}]",card
+TXN-STO02-B03-0007,"[{""item"":""yogurt"", ""qty"":8, ""price"":0.99}]",cash
+TXN-STO02-B02-0008,"[{""item"":""rice"", ""qty"":10, ""price"":0.75}]",card
+TXN-STO03-B01-0009,"[{""item"":""coffee"", ""qty"":3, ""price"":5.25}]",cash
+TXN-STO03-B02-0010,"[{""item"":""tea"", ""qty"":9, ""price"":1.20}]",card
+TXN-STO03-B03-0011,"[{""item"":""grapes"", ""qty"":6, ""price"":2.10}]",cash
+TXN-STO03-B01-0012,"[{""item"":""lettuce"", ""qty"":4, ""price"":1.05}]",card
+TXN-STO04-B01-0013,"[{""item"":""cheese"", ""qty"":5, ""price"":4.80}]",cash
+TXN-STO04-B02-0014,"[{""item"":""eggs"", ""qty"":12, ""price"":0.35}]",card
+TXN-STO04-B03-0015,"[{""item"":""chicken"", ""qty"":2, ""price"":8.75}]",cash
+TXN-STO04-B02-0016,"[{""item"":""fish"", ""qty"":3, ""price"":7.60}]",card
+TXN-STO05-B01-0017,"[{""item"":""sugar"", ""qty"":9, ""price"":0.65}]",cash
+TXN-STO05-B02-0018,"[{""item"":""flour"", ""qty"":11, ""price"":0.55}]",card
+TXN-STO05-B03-0019,"[{""item"":""soap"", ""qty"":8, ""price"":1.30}]",cash
+TXN-STO05-B01-0020,"[{""item"":""shampoo"", ""qty"":5, ""price"":3.15}]",card
+TXN-STO02-B04-0021,"[{""item"":""detergent"", ""qty"":6, ""price"":2.90}]",cash
+TXN-STO03-B04-0022,"[{""item"":""candles"", ""qty"":4, ""price"":1.45}]",card
+TXN-STO04-B04-0023,"[{""item"":""tissues"", ""qty"":7, ""price"":1.05}]",cash

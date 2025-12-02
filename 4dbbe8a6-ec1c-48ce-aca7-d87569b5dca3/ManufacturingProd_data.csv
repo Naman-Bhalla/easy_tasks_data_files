@@ -1,0 +1,26 @@
+Machine ID,Product,Quantity Produced,Defect Rate,Efficiency Score
+MC-101,Gear Assembly,465,1.80,96.2
+MC-102,Valve Block,382,2.40,91.5
+MC-103,Rotor Shaft,510,1.20,97.8
+MC-104,Pump Casing,340,3.10,83.6
+MC-105,Sensor Unit,295,2.05,88.9
+MC-106,Cooling Fan,430,1.75,94.1
+MC-107,Gear Assembly,455,2.85,89.5
+MC-108,Valve Block,368,3.40,85.2
+MC-109,Rotor Shaft,498,1.10,98.6
+MC-110,Pump Casing,320,3.60,81.7
+MC-111,Sensor Unit,305,2.25,90.3
+MC-112,Cooling Fan,415,1.95,92.4
+MC-113,Gear Assembly,470,2.10,93.8
+MC-114,Valve Block,360,2.95,87.1
+MC-115,Rotor Shaft,522,1.35,96.9
+MC-116,Pump Casing,335,3.25,84.4
+MC-117,Sensor Unit,288,2.15,89.7
+MC-118,Cooling Fan,442,1.65,95.4
+MC-119,Gear Assembly,452,2.75,90.6
+MC-120,Valve Block,375,3.05,86.5
+MC-121,Rotor Shaft,508,1.45,95.1
+MC-122,Pump Casing,345,3.50,82.9
+MC-123,Sensor Unit,298,2.35,88.1
+MC-124,Cooling Fan,438,1.55,94.8
+MC-125,Gear Assembly,462,2.65,91.8

@@ -1,0 +1,29 @@
+Transaction ID,Date,Store Location,Product Category,Units Sold,Unit Price,Discount (%),Customer ID
+TXN001,07/01/2023,Mall A,Clothing,5,55,0.05,C045
+TXN002,07/04/2023,Downtown,Electronics,8,120,0.1,C112
+TXN003,07/07/2023,Mall A,Clothing,3,40,0.0,C078
+TXN004,07/10/2023,Downtown,Electronics,7,180,0.15,C201
+TXN005,07/13/2023,Mall A,Clothing,9,95,0.2,C309
+TXN006,07/16/2023,Downtown,Electronics,2,60,0.05,C155
+TXN007,07/19/2023,Mall A,Clothing,6,150,0.3,C267
+TXN008,07/22/2023,Downtown,Electronics,4,35,0.1,C089
+TXN009,07/25/2023,Mall A,Clothing,10,80,0.25,C310
+TXN010,07/28/2023,Downtown,Electronics,1,200,0.05,C415
+TXN011,07/31/2023,Mall A,Clothing,8,45,0.4,C222
+TXN012,08/03/2023,Downtown,Electronics,3,160,0.1,C178
+TXN013,08/06/2023,Mall A,Clothing,5,75,0.15,C094
+TXN014,08/09/2023,Downtown,Electronics,9,110,0.05,C256
+TXN015,08/12/2023,Mall A,Clothing,4,65,0.35,C333
+TXN016,08/16/2023,Downtown,Electronics,7,140,0.2,C147
+TXN017,08/20/2023,Mall A,Clothing,6,50,0.1,C298
+TXN018,08/24/2023,Downtown,Electronics,2,185,0.25,C187
+TXN019,08/28/2023,Mall A,Clothing,8,90,0.05,C205
+TXN020,09/01/2023,Downtown,Electronics,5,130,0.3,C367
+TXN021,09/05/2023,Mall A,Clothing,3,35,0.12,C129
+TXN022,09/09/2023,Downtown,Electronics,9,170,0.18,C452
+TXN023,09/13/2023,Mall A,Clothing,4,105,0.22,C238
+TXN024,09/17/2023,Downtown,Electronics,10,60,0.08,C401
+TXN025,09/21/2023,Mall A,Clothing,2,155,0.28,C318
+TXN026,09/24/2023,Downtown,Electronics,6,45,0.16,C267
+TXN027,09/26/2023,Mall A,Clothing,7,125,0.32,C149
+TXN028,09/28/2023,Downtown,Electronics,5,70,0.14,C376

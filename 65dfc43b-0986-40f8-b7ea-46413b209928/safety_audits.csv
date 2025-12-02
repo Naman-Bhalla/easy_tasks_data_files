@@ -1,0 +1,16 @@
+Route,Segment,Issue,Severity Score,Near Misses,Notes
+Redwood Express,Civic Center Ramp,Signal timing imbalance,6,3,Left-turn queue backs into thru lanes
+Redwood Express,Hillcrest Tunnel,Limited visibility,8,4,Evening glare and lighting gaps reduce sight distance
+Redwood Express,East Ridge Descent,Steep grade overheating brakes,7,2,Advisory signs ignored by delivery vans
+Redwood Express,South Loop Merge,Short merge lane,6,3,Traffic from industrial park struggles to enter stream
+Coastal Loop,Bayfront Curve,Wet pavement spray,7,3,Fog and mist from harbor settles on roadway
+Coastal Loop,North Pier Access,Lane merge confusion,6,2,Visitors hesitate before entering dedicated bus lane
+Coastal Loop,Cliffside Overlook,Falling debris,9,1,Loose rocks observed after overnight storms
+Coastal Loop,Lakeside Boardwalk,Tourist crossings,5,3,Heavy pedestrian activity near seasonal fair
+Harbor Connector,Port Gate 3,Truck queue overflow,8,5,Queue spills back toward express lanes at shift change
+Harbor Connector,Dockyard Cut,Narrow lanes,7,4,Lane width reduced by temporary containers
+Harbor Connector,Causeway Rise,High crosswind,6,2,Wind gusts push empty trailers into adjacent lane
+Harbor Connector,Ferry Terminal Split,Signal blackout,8,3,Controller failures noted twice this week
+Valley Belt,Agri Market Exit,Slow farm vehicles,5,3,Harvest trucks merge at 25 mph during morning peak
+Valley Belt,Old Mill Bridge,Surface cracks,6,2,Expansion joints rattling buses and light trucks
+Valley Belt,Maple Hollow,Wildlife crossings,7,4,Deer activity spikes near dawn and dusk
